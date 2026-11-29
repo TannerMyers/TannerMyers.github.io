@@ -14,7 +14,7 @@ An up-to-date list of publications is available via [Google Scholar](https://sch
 ### Published
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6\. Leaché AD, Davis HR, Guerra EB, Herrera A, Lemos-Espinal J, Fujita MK, **Myers TC**, & Singhal S. (2026). Gene flow creates fuzzy species boundaries in fence lizards. *Systematic Biology*, syag061. DOI: [10.1093/sysbio/syag061](https://doi.org/10.1093/sysbio/syag061)  
 <br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5\. Seixas FA, Dendy S, Guan S, Rosser N, Grishin N, Davies N, Trujano-Ortega M, **Myers TC**, Counterman BA, Papa R, Gilbert LE, McMillan WO, & Mallet J. (2026). Ancient inversion polymorphisms are locally adaptive in a widespread butterfly species. *Science Advances* 12(27), eadv1982. DOI: [10.1126/sciadv.adv1982](https://doi.org/10.1093/10.1126/sciadv.adv1982)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5\. Seixas FA, Dendy S, Guan S, Rosser N, Grishin N, Davies N, Trujano-Ortega M, **Myers TC**, Counterman BA, Papa R, Gilbert LE, McMillan WO, & Mallet J. (2026). Ancient inversion polymorphisms are locally adaptive in a widespread butterfly species. *Science Advances* 12(27), eadv1982. DOI: [10.1126/sciadv.adv1982](https://doi.org/10.1126/sciadv.adv1982)  
 <br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4\. Ficarrotta V, **Myers TC**, Francescutti C, & Counterman BA. (2026). Ultraviolet reflectance accompanies classical aposematic palette in *Delias* butterflies (Family: Pieridae). *Journal of Insect Science* 26(3), ieag061. DOI: [10.1093/jisesa/ieag061](https://doi.org/10.1093/jisesa/ieag061)
 <br/>
