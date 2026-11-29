@@ -4,7 +4,6 @@ classes: wide
 author_profile: true
 permalink: /research_portfolio/
 title: "Research"
----
 
 feature_row1:
   - image_path:
@@ -18,7 +17,7 @@ feature_row2:
   - image_path:
     alt: "Genome Evolution"
     title: "Genome Evolution"
-    excerpt: ""
+    excerpt: "Structural variants can be considered 'fuel' for evolutionary processes by harboring loci linked to distinct phenotypes and reproductive isolation. I use long-read assemblies and pan-genome approaches to identify such structural variants across the population-species continuum"
     url: "/research/genomeevolution/"
     btn_label: "Read More"
     btn_class: "btn--inverse"
@@ -31,3 +30,10 @@ feature_row3:
     btn_label: "Read More"
     btn_class: "btn--inverse"
 ---
+
+<!-- ![](/assets/images/)
+{% include feature_row id="feature_row1" type="center" %}
+![](/assets/images/)
+{% include feature_row id="feature_row2" type="center" %}
+![](/assets/images/)
+{% include feature_row id="feature_row3" type="center" %} -->
